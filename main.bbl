@@ -1,0 +1,1524 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated as
+% required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+\datalist[entry]{none/global//global/global/global}
+  \entry{acemoglu2015systemic}{article}{}{}
+    \name{author}{3}{}{%
+      {{hash=AD}{%
+         family={Acemoglu},
+         familyi={A\bibinitperiod},
+         given={Daron},
+         giveni={D\bibinitperiod},
+      }}%
+      {{hash=OA}{%
+         family={Ozdaglar},
+         familyi={O\bibinitperiod},
+         given={Asuman},
+         giveni={A\bibinitperiod},
+      }}%
+      {{hash=TSA}{%
+         family={Tahbaz-Salehi},
+         familyi={T\bibinithyphendelim S\bibinitperiod},
+         given={Alireza},
+         giveni={A\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {American Economic Association}%
+    }
+    \strng{namehash}{ADOATSA1}
+    \strng{fullhash}{ADOATSA1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1257/aer.20130456
+    \endverb
+    \field{number}{2}
+    \field{pages}{564\bibrangedash 608}
+    \field{title}{Systemic Risk and Stability in Financial Networks}
+    \field{volume}{105}
+    \field{journaltitle}{American Economic Review}
+    \field{year}{2015}
+  \endentry
+
+  \entry{allen2000financial}{article}{}{}
+    \name{author}{2}{}{%
+      {{hash=AF}{%
+         family={Allen},
+         familyi={A\bibinitperiod},
+         given={Franklin},
+         giveni={F\bibinitperiod},
+      }}%
+      {{hash=GD}{%
+         family={Gale},
+         familyi={G\bibinitperiod},
+         given={Douglas},
+         giveni={D\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {University of Chicago Press}%
+    }
+    \strng{namehash}{AFGD1}
+    \strng{fullhash}{AFGD1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1086/262109
+    \endverb
+    \field{number}{1}
+    \field{pages}{1\bibrangedash 33}
+    \field{title}{Financial Contagion}
+    \field{volume}{108}
+    \field{journaltitle}{Journal of Political Economy}
+    \field{year}{2000}
+  \endentry
+
+  \entry{zhou2020graph}{article}{}{}
+    \name{author}{9}{}{%
+      {{hash=ZJ}{%
+         family={Zhou},
+         familyi={Z\bibinitperiod},
+         given={Jie},
+         giveni={J\bibinitperiod},
+      }}%
+      {{hash=CG}{%
+         family={Cui},
+         familyi={C\bibinitperiod},
+         given={Ganqu},
+         giveni={G\bibinitperiod},
+      }}%
+      {{hash=HS}{%
+         family={Hu},
+         familyi={H\bibinitperiod},
+         given={Shengding},
+         giveni={S\bibinitperiod},
+      }}%
+      {{hash=ZZ}{%
+         family={Zhang},
+         familyi={Z\bibinitperiod},
+         given={Zhengyan},
+         giveni={Z\bibinitperiod},
+      }}%
+      {{hash=YC}{%
+         family={Yang},
+         familyi={Y\bibinitperiod},
+         given={Cheng},
+         giveni={C\bibinitperiod},
+      }}%
+      {{hash=LZ}{%
+         family={Liu},
+         familyi={L\bibinitperiod},
+         given={Zhiyuan},
+         giveni={Z\bibinitperiod},
+      }}%
+      {{hash=WL}{%
+         family={Wang},
+         familyi={W\bibinitperiod},
+         given={Lifeng},
+         giveni={L\bibinitperiod},
+      }}%
+      {{hash=LC}{%
+         family={Li},
+         familyi={L\bibinitperiod},
+         given={Changcheng},
+         giveni={C\bibinitperiod},
+      }}%
+      {{hash=SM}{%
+         family={Sun},
+         familyi={S\bibinitperiod},
+         given={Maosong},
+         giveni={M\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Elsevier}%
+    }
+    \strng{namehash}{ZJ+1}
+    \strng{fullhash}{ZJCGHSZZYCLZWLLCSM1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1016/j.aiopen.2021.01.001
+    \endverb
+    \field{pages}{57\bibrangedash 81}
+    \field{title}{Graph Neural Networks: A Review of Methods and Applications}
+    \field{volume}{1}
+    \field{journaltitle}{AI Open}
+    \field{year}{2020}
+  \endentry
+
+  \entry{kipf2017semi}{inproceedings}{}{}
+    \name{author}{2}{}{%
+      {{hash=KTN}{%
+         family={Kipf},
+         familyi={K\bibinitperiod},
+         given={Thomas\bibnamedelima N.},
+         giveni={T\bibinitperiod\bibinitdelim N\bibinitperiod},
+      }}%
+      {{hash=WM}{%
+         family={Welling},
+         familyi={W\bibinitperiod},
+         given={Max},
+         giveni={M\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{KTNWM1}
+    \strng{fullhash}{KTNWM1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{booktitle}{Proceedings of the International Conference on Learning
+  Representations (ICLR)}
+    \field{title}{Semi-Supervised Classification with Graph Convolutional
+  Networks}
+    \field{year}{2017}
+  \endentry
+
+  \entry{velickovic2018graph}{inproceedings}{}{}
+    \name{author}{6}{}{%
+      {{hash=VP}{%
+         family={Veli{\v{c}}kovi{\'c}},
+         familyi={V\bibinitperiod},
+         given={Petar},
+         giveni={P\bibinitperiod},
+      }}%
+      {{hash=CG}{%
+         family={Cucurull},
+         familyi={C\bibinitperiod},
+         given={Guillem},
+         giveni={G\bibinitperiod},
+      }}%
+      {{hash=CA}{%
+         family={Casanova},
+         familyi={C\bibinitperiod},
+         given={Arantxa},
+         giveni={A\bibinitperiod},
+      }}%
+      {{hash=RA}{%
+         family={Romero},
+         familyi={R\bibinitperiod},
+         given={Adriana},
+         giveni={A\bibinitperiod},
+      }}%
+      {{hash=LP}{%
+         family={Li{\`o}},
+         familyi={L\bibinitperiod},
+         given={Pietro},
+         giveni={P\bibinitperiod},
+      }}%
+      {{hash=BY}{%
+         family={Bengio},
+         familyi={B\bibinitperiod},
+         given={Yoshua},
+         giveni={Y\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{VP+1}
+    \strng{fullhash}{VPCGCARALPBY1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{booktitle}{Proceedings of the International Conference on Learning
+  Representations (ICLR)}
+    \field{title}{Graph Attention Networks}
+    \field{year}{2018}
+  \endentry
+
+  \entry{kazemi2020representation}{article}{}{}
+    \name{author}{7}{}{%
+      {{hash=KSM}{%
+         family={Kazemi},
+         familyi={K\bibinitperiod},
+         given={Seyed\bibnamedelima Mehran},
+         giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod},
+      }}%
+      {{hash=GR}{%
+         family={Goel},
+         familyi={G\bibinitperiod},
+         given={Rishab},
+         giveni={R\bibinitperiod},
+      }}%
+      {{hash=JK}{%
+         family={Jain},
+         familyi={J\bibinitperiod},
+         given={Kshitij},
+         giveni={K\bibinitperiod},
+      }}%
+      {{hash=KI}{%
+         family={Kobyzev},
+         familyi={K\bibinitperiod},
+         given={Ivan},
+         giveni={I\bibinitperiod},
+      }}%
+      {{hash=SA}{%
+         family={Sethi},
+         familyi={S\bibinitperiod},
+         given={Akshay},
+         giveni={A\bibinitperiod},
+      }}%
+      {{hash=FP}{%
+         family={Forsyth},
+         familyi={F\bibinitperiod},
+         given={Peter},
+         giveni={P\bibinitperiod},
+      }}%
+      {{hash=PP}{%
+         family={Poupart},
+         familyi={P\bibinitperiod},
+         given={Pascal},
+         giveni={P\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{KSM+1}
+    \strng{fullhash}{KSMGRJKKISAFPPP1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{number}{70}
+    \field{pages}{1\bibrangedash 73}
+    \field{title}{Representation Learning for Dynamic Graphs: A Survey}
+    \field{volume}{21}
+    \field{journaltitle}{Journal of Machine Learning Research}
+    \field{year}{2020}
+  \endentry
+
+  \entry{wang2023temporal}{article}{}{}
+    \name{author}{4}{}{%
+      {{hash=WP}{%
+         family={Wang},
+         familyi={W\bibinitperiod},
+         given={Pengfei},
+         giveni={P\bibinitperiod},
+      }}%
+      {{hash=LJ}{%
+         family={Li},
+         familyi={L\bibinitperiod},
+         given={Jianlong},
+         giveni={J\bibinitperiod},
+      }}%
+      {{hash=ZH}{%
+         family={Zhang},
+         familyi={Z\bibinitperiod},
+         given={Haijun},
+         giveni={H\bibinitperiod},
+      }}%
+      {{hash=XM}{%
+         family={Xu},
+         familyi={X\bibinitperiod},
+         given={Mingchuan},
+         giveni={M\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Elsevier}%
+    }
+    \strng{namehash}{WP+1}
+    \strng{fullhash}{WPLJZHXM1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1016/j.frl.2022.103568
+    \endverb
+    \field{pages}{103568}
+    \field{title}{Temporal Graph Convolutional Network for Interbank Market
+  Stress Prediction}
+    \field{volume}{52}
+    \field{journaltitle}{Finance Research Letters}
+    \field{year}{2023}
+  \endentry
+
+  \entry{liang2022heterogeneous}{article}{}{}
+    \name{author}{6}{}{%
+      {{hash=LW}{%
+         family={Liang},
+         familyi={L\bibinitperiod},
+         given={Wei},
+         giveni={W\bibinitperiod},
+      }}%
+      {{hash=LJ}{%
+         family={Long},
+         familyi={L\bibinitperiod},
+         given={Jiewen},
+         giveni={J\bibinitperiod},
+      }}%
+      {{hash=LK}{%
+         family={Li},
+         familyi={L\bibinitperiod},
+         given={Keqiu},
+         giveni={K\bibinitperiod},
+      }}%
+      {{hash=PJ}{%
+         family={Peng},
+         familyi={P\bibinitperiod},
+         given={Jun},
+         giveni={J\bibinitperiod},
+      }}%
+      {{hash=ZN}{%
+         family={Zhang},
+         familyi={Z\bibinitperiod},
+         given={Nana},
+         giveni={N\bibinitperiod},
+      }}%
+      {{hash=ZX}{%
+         family={Zhang},
+         familyi={Z\bibinitperiod},
+         given={Xinchao},
+         giveni={X\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {IEEE}%
+    }
+    \strng{namehash}{LW+1}
+    \strng{fullhash}{LWLJLKPJZNZX1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1109/TII.2021.3107791
+    \endverb
+    \field{note}{HGNN r{\'e}seau financier multi-couche, application aux
+  expositions multi-types}
+    \field{number}{5}
+    \field{pages}{3573\bibrangedash 3581}
+    \field{title}{A Secure Fabric Blockchain-Based Data Transmission Technique
+  for Industrial Internet-of-Things}
+    \field{volume}{18}
+    \field{journaltitle}{IEEE Transactions on Industrial Informatics}
+    \field{year}{2022}
+  \endentry
+
+  \entry{you2020graph}{inproceedings}{}{}
+    \name{author}{6}{}{%
+      {{hash=YY}{%
+         family={You},
+         familyi={Y\bibinitperiod},
+         given={Yuning},
+         giveni={Y\bibinitperiod},
+      }}%
+      {{hash=CT}{%
+         family={Chen},
+         familyi={C\bibinitperiod},
+         given={Tianlong},
+         giveni={T\bibinitperiod},
+      }}%
+      {{hash=SY}{%
+         family={Sui},
+         familyi={S\bibinitperiod},
+         given={Yonglong},
+         giveni={Y\bibinitperiod},
+      }}%
+      {{hash=CT}{%
+         family={Chen},
+         familyi={C\bibinitperiod},
+         given={Ting},
+         giveni={T\bibinitperiod},
+      }}%
+      {{hash=WZ}{%
+         family={Wang},
+         familyi={W\bibinitperiod},
+         given={Zhangyang},
+         giveni={Z\bibinitperiod},
+      }}%
+      {{hash=SY}{%
+         family={Shen},
+         familyi={S\bibinitperiod},
+         given={Yang},
+         giveni={Y\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{YY+1}
+    \strng{fullhash}{YYCTSYCTWZSY1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{booktitle}{Advances in Neural Information Processing Systems
+  (NeurIPS)}
+    \field{pages}{5812\bibrangedash 5823}
+    \field{title}{Graph Contrastive Learning with Augmentations}
+    \field{volume}{33}
+    \field{year}{2020}
+  \endentry
+
+  \entry{chen2021incorporating}{article}{}{}
+    \name{author}{4}{}{%
+      {{hash=CW}{%
+         family={Chen},
+         familyi={C\bibinitperiod},
+         given={Wei},
+         giveni={W\bibinitperiod},
+      }}%
+      {{hash=QY}{%
+         family={Qian},
+         familyi={Q\bibinitperiod},
+         given={Yufei},
+         giveni={Y\bibinitperiod},
+      }}%
+      {{hash=LJ}{%
+         family={Liang},
+         familyi={L\bibinitperiod},
+         given={Jingyi},
+         giveni={J\bibinitperiod},
+      }}%
+      {{hash=XS}{%
+         family={Xia},
+         familyi={X\bibinitperiod},
+         given={Shu},
+         giveni={S\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Elsevier}%
+    }
+    \strng{namehash}{CW+1}
+    \strng{fullhash}{CWQYLJXS1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1016/j.knosys.2021.107242
+    \endverb
+    \field{pages}{107242}
+    \field{title}{Incorporating Sector and Supply-Chain Relations for Stock
+  Prediction via Relational Graph Neural Networks}
+    \field{volume}{227}
+    \field{journaltitle}{Knowledge-Based Systems}
+    \field{year}{2021}
+  \endentry
+
+  \entry{yuan2022explainability}{article}{}{}
+    \name{author}{4}{}{%
+      {{hash=YH}{%
+         family={Yuan},
+         familyi={Y\bibinitperiod},
+         given={Hao},
+         giveni={H\bibinitperiod},
+      }}%
+      {{hash=YH}{%
+         family={Yu},
+         familyi={Y\bibinitperiod},
+         given={Haiyang},
+         giveni={H\bibinitperiod},
+      }}%
+      {{hash=GS}{%
+         family={Gui},
+         familyi={G\bibinitperiod},
+         given={Shurui},
+         giveni={S\bibinitperiod},
+      }}%
+      {{hash=JS}{%
+         family={Ji},
+         familyi={J\bibinitperiod},
+         given={Shuiwang},
+         giveni={S\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {IEEE}%
+    }
+    \strng{namehash}{YH+1}
+    \strng{fullhash}{YHYHGSJS1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1109/TPAMI.2022.3204418
+    \endverb
+    \field{number}{5}
+    \field{pages}{5782\bibrangedash 5799}
+    \field{title}{Explainability in Graph Neural Networks: A Taxonomic Survey}
+    \field{volume}{45}
+    \field{journaltitle}{IEEE Transactions on Pattern Analysis and Machine
+  Intelligence}
+    \field{year}{2023}
+  \endentry
+
+  \entry{shi2022heterogeneous}{article}{}{}
+    \name{author}{3}{}{%
+      {{hash=SL}{%
+         family={Shi},
+         familyi={S\bibinitperiod},
+         given={Lei},
+         giveni={L\bibinitperiod},
+      }}%
+      {{hash=LX}{%
+         family={Li},
+         familyi={L\bibinitperiod},
+         given={Xiaoyun},
+         giveni={X\bibinitperiod},
+      }}%
+      {{hash=TZ}{%
+         family={Tang},
+         familyi={T\bibinitperiod},
+         given={Zhengliang},
+         giveni={Z\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Elsevier}%
+    }
+    \strng{namehash}{SLLXTZ1}
+    \strng{fullhash}{SLLXTZ1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1016/j.knosys.2021.108100
+    \endverb
+    \field{pages}{108100}
+    \field{title}{Heterogeneous Graph Neural Network for {SME} Credit Risk
+  Assessment}
+    \field{volume}{240}
+    \field{journaltitle}{Knowledge-Based Systems}
+    \field{year}{2022}
+  \endentry
+
+  \entry{liuGraphbasedFrameworkDetecting2021}{inproceedings}{}{}
+    \name{author}{7}{}{%
+      {{hash=LY}{%
+         family={Liu},
+         familyi={L\bibinitperiod},
+         given={Yang},
+         giveni={Y\bibinitperiod},
+      }}%
+      {{hash=AX}{%
+         family={Ao},
+         familyi={A\bibinitperiod},
+         given={Xiang},
+         giveni={X\bibinitperiod},
+      }}%
+      {{hash=QZ}{%
+         family={Qin},
+         familyi={Q\bibinitperiod},
+         given={Zidi},
+         giveni={Z\bibinitperiod},
+      }}%
+      {{hash=CJ}{%
+         family={Chi},
+         familyi={C\bibinitperiod},
+         given={Jianfeng},
+         giveni={J\bibinitperiod},
+      }}%
+      {{hash=FJ}{%
+         family={Feng},
+         familyi={F\bibinitperiod},
+         given={Jinghua},
+         giveni={J\bibinitperiod},
+      }}%
+      {{hash=YH}{%
+         family={Yang},
+         familyi={Y\bibinitperiod},
+         given={Hao},
+         giveni={H\bibinitperiod},
+      }}%
+      {{hash=HQ}{%
+         family={He},
+         familyi={H\bibinitperiod},
+         given={Qing},
+         giveni={Q\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {ACM}%
+    }
+    \strng{namehash}{LY+1}
+    \strng{fullhash}{LYAXQZCJFJYHHQ1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{booktitle}{Proceedings of The Web Conference (WWW)}
+    \verb{doi}
+    \verb 10.1145/3442381.3449989
+    \endverb
+    \field{pages}{3168\bibrangedash 3177}
+    \field{title}{Pick and Choose: A {GNN}-Based Imbalanced Learning Approach
+  for Fraud Detection}
+    \field{year}{2021}
+  \endentry
+
+  \entry{wu2022financial}{article}{}{}
+    \name{author}{4}{}{%
+      {{hash=WQ}{%
+         family={Wu},
+         familyi={W\bibinitperiod},
+         given={Qiong},
+         giveni={Q\bibinitperiod},
+      }}%
+      {{hash=CY}{%
+         family={Chen},
+         familyi={C\bibinitperiod},
+         given={Yilin},
+         giveni={Y\bibinitperiod},
+      }}%
+      {{hash=LZ}{%
+         family={Liu},
+         familyi={L\bibinitperiod},
+         given={Zhongchuan},
+         giveni={Z\bibinitperiod},
+      }}%
+      {{hash=PJ}{%
+         family={Peng},
+         familyi={P\bibinitperiod},
+         given={Jun},
+         giveni={J\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Elsevier}%
+    }
+    \strng{namehash}{WQ+1}
+    \strng{fullhash}{WQCYLZPJ1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1016/j.eswa.2022.117628
+    \endverb
+    \field{pages}{117628}
+    \field{title}{Detecting Systemically Important Financial Institutions via
+  Graph Attention Networks}
+    \field{volume}{204}
+    \field{journaltitle}{Expert Systems with Applications}
+    \field{year}{2022}
+  \endentry
+
+  \entry{cheng2022contagion}{article}{}{}
+    \name{author}{5}{}{%
+      {{hash=CD}{%
+         family={Cheng},
+         familyi={C\bibinitperiod},
+         given={Dawei},
+         giveni={D\bibinitperiod},
+      }}%
+      {{hash=YF}{%
+         family={Yang},
+         familyi={Y\bibinitperiod},
+         given={Fangzhou},
+         giveni={F\bibinitperiod},
+      }}%
+      {{hash=SX}{%
+         family={Shang},
+         familyi={S\bibinitperiod},
+         given={Xiaoyang},
+         giveni={X\bibinitperiod},
+      }}%
+      {{hash=LY}{%
+         family={Liu},
+         familyi={L\bibinitperiod},
+         given={Yi},
+         giveni={Y\bibinitperiod},
+      }}%
+      {{hash=LY}{%
+         family={Liang},
+         familyi={L\bibinitperiod},
+         given={Yuanqing},
+         giveni={Y\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{CD+1}
+    \strng{fullhash}{CDYFSXLYLY1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.24963/ijcai.2022/648
+    \endverb
+    \field{pages}{4661\bibrangedash 4667}
+    \field{title}{Financial Risk Analysis for {SMEs} with Graph-Based Supply
+  Chain Mining}
+    \field{journaltitle}{Proceedings of the International Joint Conference on
+  Artificial Intelligence (IJCAI)}
+    \field{year}{2022}
+  \endentry
+
+  \entry{feng2022temporal}{article}{}{}
+    \name{author}{4}{}{%
+      {{hash=FS}{%
+         family={Feng},
+         familyi={F\bibinitperiod},
+         given={Shen},
+         giveni={S\bibinitperiod},
+      }}%
+      {{hash=DX}{%
+         family={Duan},
+         familyi={D\bibinitperiod},
+         given={Xiaodan},
+         giveni={X\bibinitperiod},
+      }}%
+      {{hash=SD}{%
+         family={Shen},
+         familyi={S\bibinitperiod},
+         given={Da},
+         giveni={D\bibinitperiod},
+      }}%
+      {{hash=NL}{%
+         family={Niu},
+         familyi={N\bibinitperiod},
+         given={Lianwei},
+         giveni={L\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Elsevier}%
+    }
+    \strng{namehash}{FS+1}
+    \strng{fullhash}{FSDXSDNL1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1016/j.asoc.2022.109748
+    \endverb
+    \field{pages}{109748}
+    \field{title}{Temporal Graph Convolutional Network for the Prediction of
+  Systemic Risk Propagation in the Interbank Market}
+    \field{volume}{131}
+    \field{journaltitle}{Applied Soft Computing}
+    \field{year}{2022}
+  \endentry
+
+  \entry{liu2021pick}{inproceedings}{}{}
+    \name{author}{5}{}{%
+      {{hash=LM}{%
+         family={Liu},
+         familyi={L\bibinitperiod},
+         given={Mengling},
+         giveni={M\bibinitperiod},
+      }}%
+      {{hash=GY}{%
+         family={Gao},
+         familyi={G\bibinitperiod},
+         given={Yan},
+         giveni={Y\bibinitperiod},
+      }}%
+      {{hash=HZ}{%
+         family={He},
+         familyi={H\bibinitperiod},
+         given={Zifeng},
+         giveni={Z\bibinitperiod},
+      }}%
+      {{hash=CW}{%
+         family={Chen},
+         familyi={C\bibinitperiod},
+         given={Wenye},
+         giveni={W\bibinitperiod},
+      }}%
+      {{hash=LR}{%
+         family={Liang},
+         familyi={L\bibinitperiod},
+         given={Renquan},
+         giveni={R\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {IEEE}%
+    }
+    \strng{namehash}{LM+1}
+    \strng{fullhash}{LMGYHZCWLR1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{booktitle}{Proceedings of the 25th International Conference on
+  Pattern Recognition (ICPR)}
+    \verb{doi}
+    \verb 10.1109/ICPR48806.2021.9412239
+    \endverb
+    \field{pages}{1949\bibrangedash 1956}
+    \field{title}{Graph-Based Approach for Financial Fraud Detection in
+  Insurance Claim Networks}
+    \field{year}{2021}
+  \endentry
+
+  \entry{deng2021graph}{inproceedings}{}{}
+    \name{author}{2}{}{%
+      {{hash=DA}{%
+         family={Deng},
+         familyi={D\bibinitperiod},
+         given={Ailin},
+         giveni={A\bibinitperiod},
+      }}%
+      {{hash=HB}{%
+         family={Hooi},
+         familyi={H\bibinitperiod},
+         given={Bryan},
+         giveni={B\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{DAHB1}
+    \strng{fullhash}{DAHB1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{booktitle}{Proceedings of the AAAI Conference on Artificial
+  Intelligence}
+    \verb{doi}
+    \verb 10.1609/aaai.v35i5.16523
+    \endverb
+    \field{pages}{4027\bibrangedash 4035}
+    \field{title}{Graph Neural Network-Based Anomaly Detection in Multivariate
+  Time Series}
+    \field{volume}{35}
+    \field{year}{2021}
+  \endentry
+
+  \entry{zhang2023dynamic}{article}{}{}
+    \name{author}{4}{}{%
+      {{hash=ZW}{%
+         family={Zhang},
+         familyi={Z\bibinitperiod},
+         given={Weiwei},
+         giveni={W\bibinitperiod},
+      }}%
+      {{hash=CH}{%
+         family={Chen},
+         familyi={C\bibinitperiod},
+         given={Hao},
+         giveni={H\bibinitperiod},
+      }}%
+      {{hash=LY}{%
+         family={Li},
+         familyi={L\bibinitperiod},
+         given={Yuning},
+         giveni={Y\bibinitperiod},
+      }}%
+      {{hash=ZY}{%
+         family={Zou},
+         familyi={Z\bibinitperiod},
+         given={Yu},
+         giveni={Y\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {IEEE}%
+    }
+    \strng{namehash}{ZW+1}
+    \strng{fullhash}{ZWCHLYZY1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1109/TKDE.2022.3233999
+    \endverb
+    \field{number}{9}
+    \field{pages}{9203\bibrangedash 9217}
+    \field{title}{Dynamic Graph Transformer for High-Frequency Market
+  Microstructure Modeling}
+    \field{volume}{35}
+    \field{journaltitle}{IEEE Transactions on Knowledge and Data Engineering}
+    \field{year}{2023}
+  \endentry
+
+  \entry{bisfsb2009}{report}{}{}
+    \name{author}{1}{}{%
+      {{hash=F}{%
+         family={{Financial Stability Board}},
+         familyi={F\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{F1}
+    \strng{fullhash}{F1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{Guidance to Assess the Systemic Importance of Financial
+  Institutions, Markets and Instruments: Initial Considerations}
+    \list{institution}{1}{%
+      {Bank for International Settlements}%
+    }
+    \field{type}{techreport}
+    \field{year}{2009}
+  \endentry
+
+  \entry{brownlees2017srisk}{article}{}{}
+    \name{author}{2}{}{%
+      {{hash=BC}{%
+         family={Brownlees},
+         familyi={B\bibinitperiod},
+         given={Christian},
+         giveni={C\bibinitperiod},
+      }}%
+      {{hash=ERF}{%
+         family={Engle},
+         familyi={E\bibinitperiod},
+         given={Robert\bibnamedelima F.},
+         giveni={R\bibinitperiod\bibinitdelim F\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Oxford University Press}%
+    }
+    \strng{namehash}{BCERF1}
+    \strng{fullhash}{BCERF1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1093/rfs/hhw060
+    \endverb
+    \field{number}{1}
+    \field{pages}{48\bibrangedash 79}
+    \field{title}{{SRISK}: A Conditional Capital Shortfall Measure of Systemic
+  Risk}
+    \field{volume}{30}
+    \field{journaltitle}{The Review of Financial Studies}
+    \field{year}{2017}
+  \endentry
+
+  \entry{adrian2016covar}{article}{}{}
+    \name{author}{2}{}{%
+      {{hash=AT}{%
+         family={Adrian},
+         familyi={A\bibinitperiod},
+         given={Tobias},
+         giveni={T\bibinitperiod},
+      }}%
+      {{hash=BMK}{%
+         family={Brunnermeier},
+         familyi={B\bibinitperiod},
+         given={Markus\bibnamedelima K.},
+         giveni={M\bibinitperiod\bibinitdelim K\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {American Economic Association}%
+    }
+    \strng{namehash}{ATBMK1}
+    \strng{fullhash}{ATBMK1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1257/aer.20120555
+    \endverb
+    \field{number}{7}
+    \field{pages}{1705\bibrangedash 1741}
+    \field{title}{{CoVaR}}
+    \field{volume}{106}
+    \field{journaltitle}{American Economic Review}
+    \field{year}{2016}
+  \endentry
+
+  \entry{forbes2002no}{article}{}{}
+    \name{author}{2}{}{%
+      {{hash=FKJ}{%
+         family={Forbes},
+         familyi={F\bibinitperiod},
+         given={Kristin\bibnamedelima J.},
+         giveni={K\bibinitperiod\bibinitdelim J\bibinitperiod},
+      }}%
+      {{hash=RR}{%
+         family={Rigobon},
+         familyi={R\bibinitperiod},
+         given={Roberto},
+         giveni={R\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Wiley}%
+    }
+    \strng{namehash}{FKJRR1}
+    \strng{fullhash}{FKJRR1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1111/0022-1082.00494
+    \endverb
+    \field{number}{5}
+    \field{pages}{2223\bibrangedash 2261}
+    \field{title}{No Contagion, Only Interdependence: Measuring Stock Market
+  Comovements}
+    \field{volume}{57}
+    \field{journaltitle}{Journal of Finance}
+    \field{year}{2002}
+  \endentry
+
+  \entry{eisenberg2001systemic}{article}{}{}
+    \name{author}{2}{}{%
+      {{hash=EL}{%
+         family={Eisenberg},
+         familyi={E\bibinitperiod},
+         given={Larry},
+         giveni={L\bibinitperiod},
+      }}%
+      {{hash=NTH}{%
+         family={Noe},
+         familyi={N\bibinitperiod},
+         given={Thomas\bibnamedelima H.},
+         giveni={T\bibinitperiod\bibinitdelim H\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {INFORMS}%
+    }
+    \strng{namehash}{ELNTH1}
+    \strng{fullhash}{ELNTH1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1287/mnsc.47.2.236.9835
+    \endverb
+    \field{number}{2}
+    \field{pages}{236\bibrangedash 249}
+    \field{title}{Systemic Risk in Financial Systems}
+    \field{volume}{47}
+    \field{journaltitle}{Management Science}
+    \field{year}{2001}
+  \endentry
+
+  \entry{barabasi2016network}{book}{}{}
+    \name{author}{1}{}{%
+      {{hash=BAL}{%
+         family={Barab{\'a}si},
+         familyi={B\bibinitperiod},
+         given={Albert-L{\'a}szl{\'o}},
+         giveni={A\bibinithyphendelim L\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Cambridge University Press}%
+    }
+    \strng{namehash}{BAL1}
+    \strng{fullhash}{BAL1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{isbn}{9781107076266}
+    \field{title}{Network Science}
+    \field{year}{2016}
+  \endentry
+
+  \entry{barabasi2000error}{article}{}{}
+    \name{author}{3}{}{%
+      {{hash=AR}{%
+         family={Albert},
+         familyi={A\bibinitperiod},
+         given={R{\'e}ka},
+         giveni={R\bibinitperiod},
+      }}%
+      {{hash=JH}{%
+         family={Jeong},
+         familyi={J\bibinitperiod},
+         given={Hawoong},
+         giveni={H\bibinitperiod},
+      }}%
+      {{hash=BAL}{%
+         family={Barab{\'a}si},
+         familyi={B\bibinitperiod},
+         given={Albert-L{\'a}szl{\'o}},
+         giveni={A\bibinithyphendelim L\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Nature Publishing Group}%
+    }
+    \strng{namehash}{ARJHBAL1}
+    \strng{fullhash}{ARJHBAL1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1038/35019019
+    \endverb
+    \field{pages}{378\bibrangedash 382}
+    \field{title}{Error and Attack Tolerance of Complex Networks}
+    \field{volume}{406}
+    \field{journaltitle}{Nature}
+    \field{year}{2000}
+  \endentry
+
+  \entry{gilmer2017neural}{inproceedings}{}{}
+    \name{author}{5}{}{%
+      {{hash=GJ}{%
+         family={Gilmer},
+         familyi={G\bibinitperiod},
+         given={Justin},
+         giveni={J\bibinitperiod},
+      }}%
+      {{hash=SKT}{%
+         family={Sch{\"u}tt},
+         familyi={S\bibinitperiod},
+         given={Kristof\bibnamedelima T.},
+         giveni={K\bibinitperiod\bibinitdelim T\bibinitperiod},
+      }}%
+      {{hash=RPF}{%
+         family={Riley},
+         familyi={R\bibinitperiod},
+         given={Patrick\bibnamedelima F.},
+         giveni={P\bibinitperiod\bibinitdelim F\bibinitperiod},
+      }}%
+      {{hash=VO}{%
+         family={Vinyals},
+         familyi={V\bibinitperiod},
+         given={Oriol},
+         giveni={O\bibinitperiod},
+      }}%
+      {{hash=DGE}{%
+         family={Dahl},
+         familyi={D\bibinitperiod},
+         given={George\bibnamedelima E.},
+         giveni={G\bibinitperiod\bibinitdelim E\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {PMLR}%
+    }
+    \strng{namehash}{GJ+1}
+    \strng{fullhash}{GJSKTRPFVODGE1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{booktitle}{Proceedings of the International Conference on Machine
+  Learning (ICML)}
+    \field{pages}{1263\bibrangedash 1272}
+    \field{title}{Neural Message Passing for Quantum Chemistry}
+    \field{volume}{70}
+    \field{year}{2017}
+  \endentry
+
+  \entry{hamilton2017inductive}{inproceedings}{}{}
+    \name{author}{3}{}{%
+      {{hash=HWL}{%
+         family={Hamilton},
+         familyi={H\bibinitperiod},
+         given={William\bibnamedelima L.},
+         giveni={W\bibinitperiod\bibinitdelim L\bibinitperiod},
+      }}%
+      {{hash=YZ}{%
+         family={Ying},
+         familyi={Y\bibinitperiod},
+         given={Zhitao},
+         giveni={Z\bibinitperiod},
+      }}%
+      {{hash=LJ}{%
+         family={Leskovec},
+         familyi={L\bibinitperiod},
+         given={Jure},
+         giveni={J\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{HWLYZLJ1}
+    \strng{fullhash}{HWLYZLJ1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{booktitle}{Advances in Neural Information Processing Systems
+  (NeurIPS)}
+    \field{title}{Inductive Representation Learning on Large Graphs}
+    \field{volume}{30}
+    \field{year}{2017}
+  \endentry
+
+  \entry{zhao2019t}{article}{}{}
+    \name{author}{8}{}{%
+      {{hash=ZL}{%
+         family={Zhao},
+         familyi={Z\bibinitperiod},
+         given={Ling},
+         giveni={L\bibinitperiod},
+      }}%
+      {{hash=SY}{%
+         family={Song},
+         familyi={S\bibinitperiod},
+         given={Yujiao},
+         giveni={Y\bibinitperiod},
+      }}%
+      {{hash=ZC}{%
+         family={Zhang},
+         familyi={Z\bibinitperiod},
+         given={Chao},
+         giveni={C\bibinitperiod},
+      }}%
+      {{hash=LY}{%
+         family={Liu},
+         familyi={L\bibinitperiod},
+         given={Yu},
+         giveni={Y\bibinitperiod},
+      }}%
+      {{hash=WP}{%
+         family={Wang},
+         familyi={W\bibinitperiod},
+         given={Pu},
+         giveni={P\bibinitperiod},
+      }}%
+      {{hash=LT}{%
+         family={Lin},
+         familyi={L\bibinitperiod},
+         given={Tao},
+         giveni={T\bibinitperiod},
+      }}%
+      {{hash=DM}{%
+         family={Deng},
+         familyi={D\bibinitperiod},
+         given={Min},
+         giveni={M\bibinitperiod},
+      }}%
+      {{hash=LH}{%
+         family={Li},
+         familyi={L\bibinitperiod},
+         given={Haifeng},
+         giveni={H\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {IEEE}%
+    }
+    \strng{namehash}{ZL+1}
+    \strng{fullhash}{ZLSYZCLYWPLTDMLH1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1109/TITS.2019.2935152
+    \endverb
+    \field{number}{9}
+    \field{pages}{3694\bibrangedash 3707}
+    \field{title}{{T-GCN}: A Temporal Graph Convolutional Network for Traffic
+  Prediction}
+    \field{volume}{21}
+    \field{journaltitle}{IEEE Transactions on Intelligent Transportation
+  Systems}
+    \field{year}{2020}
+  \endentry
+
+  \entry{rossi2020temporal}{article}{}{}
+    \name{author}{6}{}{%
+      {{hash=RE}{%
+         family={Rossi},
+         familyi={R\bibinitperiod},
+         given={Emanuele},
+         giveni={E\bibinitperiod},
+      }}%
+      {{hash=CB}{%
+         family={Chamberlain},
+         familyi={C\bibinitperiod},
+         given={Ben},
+         giveni={B\bibinitperiod},
+      }}%
+      {{hash=FF}{%
+         family={Frasca},
+         familyi={F\bibinitperiod},
+         given={Fabrizio},
+         giveni={F\bibinitperiod},
+      }}%
+      {{hash=ED}{%
+         family={Eynard},
+         familyi={E\bibinitperiod},
+         given={Davide},
+         giveni={D\bibinitperiod},
+      }}%
+      {{hash=BM}{%
+         family={Bronstein},
+         familyi={B\bibinitperiod},
+         given={Michael},
+         giveni={M\bibinitperiod},
+      }}%
+      {{hash=MF}{%
+         family={Monti},
+         familyi={M\bibinitperiod},
+         given={Federico},
+         giveni={F\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{RE+1}
+    \strng{fullhash}{RECBFFEDBMMF1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{title}{Temporal Graph Networks for Deep Learning on Dynamic Graphs}
+    \field{journaltitle}{arXiv preprint arXiv:2006.10637}
+    \field{year}{2020}
+  \endentry
+
+  \entry{brody2022attentive}{inproceedings}{}{}
+    \name{author}{3}{}{%
+      {{hash=BS}{%
+         family={Brody},
+         familyi={B\bibinitperiod},
+         given={Shaked},
+         giveni={S\bibinitperiod},
+      }}%
+      {{hash=AU}{%
+         family={Alon},
+         familyi={A\bibinitperiod},
+         given={Uri},
+         giveni={U\bibinitperiod},
+      }}%
+      {{hash=YE}{%
+         family={Yahav},
+         familyi={Y\bibinitperiod},
+         given={Eran},
+         giveni={E\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{BSAUYE1}
+    \strng{fullhash}{BSAUYE1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{booktitle}{International Conference on Learning Representations
+  (ICLR)}
+    \field{title}{How Attentive are Graph Attention Networks?}
+    \field{year}{2022}
+  \endentry
+
+  \entry{hurd2016contagion}{article}{}{}
+    \name{author}{1}{}{%
+      {{hash=HTR}{%
+         family={Hurd},
+         familyi={H\bibinitperiod},
+         given={Thomas\bibnamedelima R.},
+         giveni={T\bibinitperiod\bibinitdelim R\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Springer International Publishing}%
+    }
+    \strng{namehash}{HTR1}
+    \strng{fullhash}{HTR1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1007/978-3-319-33930-6
+    \endverb
+    \field{title}{Contagion! {The} Spread of Systemic Risk in Financial
+  Networks}
+    \field{journaltitle}{SpringerBriefs in Quantitative Finance}
+    \field{year}{2016}
+  \endentry
+
+  \entry{schneider2011mitigation}{article}{}{}
+    \name{author}{5}{}{%
+      {{hash=SCM}{%
+         family={Schneider},
+         familyi={S\bibinitperiod},
+         given={Christian\bibnamedelima M.},
+         giveni={C\bibinitperiod\bibinitdelim M\bibinitperiod},
+      }}%
+      {{hash=MAA}{%
+         family={Moreira},
+         familyi={M\bibinitperiod},
+         given={Andr{\'e}\bibnamedelima A.},
+         giveni={A\bibinitperiod\bibinitdelim A\bibinitperiod},
+      }}%
+      {{hash=AJS}{%
+         family={Andrade},
+         familyi={A\bibinitperiod},
+         given={Jos{\'e}\bibnamedelima S.},
+         giveni={J\bibinitperiod\bibinitdelim S\bibinitperiod},
+      }}%
+      {{hash=HS}{%
+         family={Havlin},
+         familyi={H\bibinitperiod},
+         given={Shlomo},
+         giveni={S\bibinitperiod},
+      }}%
+      {{hash=HHJ}{%
+         family={Herrmann},
+         familyi={H\bibinitperiod},
+         given={Hans\bibnamedelima J.},
+         giveni={H\bibinitperiod\bibinitdelim J\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {National Academy of Sciences}%
+    }
+    \strng{namehash}{SCM+1}
+    \strng{fullhash}{SCMMAAAJSHSHHJ1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1073/pnas.1009440108
+    \endverb
+    \field{number}{10}
+    \field{pages}{3838\bibrangedash 3841}
+    \field{title}{Mitigation of Malicious Attacks on Networks}
+    \field{volume}{108}
+    \field{journaltitle}{Proceedings of the National Academy of Sciences}
+    \field{year}{2011}
+  \endentry
+
+  \entry{lipton2018mythos}{article}{}{}
+    \name{author}{1}{}{%
+      {{hash=LZC}{%
+         family={Lipton},
+         familyi={L\bibinitperiod},
+         given={Zachary\bibnamedelima C.},
+         giveni={Z\bibinitperiod\bibinitdelim C\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {ACM}%
+    }
+    \strng{namehash}{LZC1}
+    \strng{fullhash}{LZC1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \verb{doi}
+    \verb 10.1145/3236386.3241340
+    \endverb
+    \field{number}{3}
+    \field{pages}{31\bibrangedash 57}
+    \field{title}{The Mythos of Model Interpretability}
+    \field{volume}{16}
+    \field{journaltitle}{Queue}
+    \field{year}{2018}
+  \endentry
+
+  \entry{ying2019gnnexplainer}{inproceedings}{}{}
+    \name{author}{5}{}{%
+      {{hash=YZ}{%
+         family={Ying},
+         familyi={Y\bibinitperiod},
+         given={Zhitao},
+         giveni={Z\bibinitperiod},
+      }}%
+      {{hash=BD}{%
+         family={Bourgeois},
+         familyi={B\bibinitperiod},
+         given={Dylan},
+         giveni={D\bibinitperiod},
+      }}%
+      {{hash=YJ}{%
+         family={You},
+         familyi={Y\bibinitperiod},
+         given={Jiaxuan},
+         giveni={J\bibinitperiod},
+      }}%
+      {{hash=ZM}{%
+         family={Zitnik},
+         familyi={Z\bibinitperiod},
+         given={Marinka},
+         giveni={M\bibinitperiod},
+      }}%
+      {{hash=LJ}{%
+         family={Leskovec},
+         familyi={L\bibinitperiod},
+         given={Jure},
+         giveni={J\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{YZ+1}
+    \strng{fullhash}{YZBDYJZMLJ1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{booktitle}{Advances in Neural Information Processing Systems
+  (NeurIPS)}
+    \field{title}{{GNNExplainer}: Generating Explanations for Graph Neural
+  Networks}
+    \field{volume}{32}
+    \field{year}{2019}
+  \endentry
+
+  \entry{bisbis2021}{report}{}{}
+    \name{author}{1}{}{%
+      {{hash=B}{%
+         family={{Bank for International Settlements}},
+         familyi={B\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{B1}
+    \strng{fullhash}{B1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{number}{BIS Papers No.\ 123}
+    \field{title}{Artificial Intelligence and Machine Learning in Central
+  Banking}
+    \list{institution}{1}{%
+      {Bank for International Settlements}%
+    }
+    \field{type}{techreport}
+    \field{year}{2021}
+  \endentry
+\enddatalist
+\endinput

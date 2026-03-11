@@ -1,0 +1,17 @@
+\babel@toc {french}{}\relax 
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {2.1}{\ignorespaces Évolution estimée du nombre de publications sur les GNN appliqués aux réseaux financiers (sources : arXiv, IEEE, ACM, 2019--2025).}}{13}{figure.caption.5}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {6.1}{\ignorespaces Architecture SysRisk-GAT proposée pour l'analyse du risque systémique. Le module GRU temporel introduit une récurrence sur $T$ périodes passées, permettant de capturer l'évolution dynamique du réseau financier.}}{33}{figure.caption.9}%
+\contentsline {figure}{\numberline {6.2}{\ignorespaces Walk-forward validation pour l'évaluation temporelle du modèle SysRisk-GAT.}}{34}{figure.caption.10}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {7.1}{\ignorespaces Dynamiques de propagation simulées selon les trois scénarios de crise. Le choc systémique dépasse le seuil d'alerte réglementaire (10\%) dès la période 1.}}{38}{figure.caption.11}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {10.1}{\ignorespaces Architecture d'un système SupTech basé sur SysRisk-GAT.}}{46}{figure.caption.14}%
+\addvspace {10\p@ }

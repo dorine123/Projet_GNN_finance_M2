@@ -1,0 +1,69 @@
+This is BibTeX, Version 0.99e
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: main.aux
+Reallocating 'name_of_file' (item size: 1) to 9 items.
+The style file: biblatex.bst
+Reallocating 'name_of_file' (item size: 1) to 9 items.
+Reallocating 'name_of_file' (item size: 1) to 11 items.
+Reallocating 'glb_str_end' (item size: 4) to 20 items.
+Reallocating 'glb_str_ptr' (item size: 4) to 20 items.
+Reallocating 'global_strs' (item size: 1) to 4000000 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'wiz_functions' (item size: 4) to 6000 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'field_info' (item size: 4) to 10180 items.
+Database file #1: main-blx.bib
+Database file #2: references.bib
+Biblatex version: 3.21
+Reallocating 'wiz_functions' (item size: 4) to 9000 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+You've used 37 entries,
+            6402 wiz_defined-function locations,
+            1439 strings with 16580 characters,
+and the built_in function-call counts, 361777 in all, are:
+= -- 31159
+> -- 4526
+< -- 1144
++ -- 12136
+- -- 1774
+* -- 25046
+:= -- 43985
+add.period$ -- 0
+call.type$ -- 37
+change.case$ -- 654
+chr.to.int$ -- 42
+cite$ -- 72
+duplicate$ -- 39858
+empty$ -- 29560
+format.name$ -- 2980
+if$ -- 71054
+int.to.chr$ -- 0
+int.to.str$ -- 98
+missing$ -- 0
+newline$ -- 1492
+num.names$ -- 1822
+pop$ -- 14000
+preamble$ -- 1
+purify$ -- 983
+quote$ -- 0
+skip$ -- 7270
+stack$ -- 0
+substring$ -- 56785
+swap$ -- 6076
+text.length$ -- 925
+text.prefix$ -- 0
+top$ -- 1
+type$ -- 1244
+warning$ -- 0
+while$ -- 5597
+width$ -- 0
+write$ -- 1456

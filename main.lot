@@ -1,0 +1,18 @@
+\babel@toc {french}{}\relax 
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {2.1}{\ignorespaces Tableau comparatif des travaux récents sur les GNN appliqués aux réseaux financiers (2020--2025).}}{16}{table.2.1}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {4.1}{\ignorespaces Mesures structurelles des graphes financiers.}}{26}{table.caption.6}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {5.1}{\ignorespaces Avantages et limites des GNN pour les applications financières.}}{30}{table.caption.7}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {6.1}{\ignorespaces Features des nœuds du graphe financier.}}{32}{table.caption.8}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {8.1}{\ignorespaces Métriques d'évaluation utilisées pour SysRisk-GAT.}}{39}{table.caption.12}%
+\contentsline {table}{\numberline {8.2}{\ignorespaces Performances comparatives de SysRisk-GAT vs. baselines (résultats simulés sur données BCE synthétiques, $N=150$ institutions, $T=8$ ans).}}{40}{table.caption.13}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
